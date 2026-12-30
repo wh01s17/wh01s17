@@ -178,7 +178,7 @@ permission denied: self-destruct disabled
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/wh01s17/gp-reader" aria-label="Open the GP Reader repository">
-        <img height="180" src="https://raw.githubusercontent.com/wh01s17/gp-reader/main/docs/captura.png" alt="GP Reader playing a guitar exercise: tablature, track mixer and a fretboard showing the current note">
+        <img height="180" src="https://raw.githubusercontent.com/wh01s17/gp-reader/main/docs/inicio.png" alt="GP Reader home page: a riff travelling in perspective towards a guitar fretboard with coloured strings">
       </a>
       <h3><a href="https://github.com/wh01s17/gp-reader">GP Reader</a></h3>
       <p>A browser practice tool for Guitar Pro, MusicXML and TablEdit files: live speed control, loops, a speed trainer, per-track mixing, and a fretboard and keyboard that follow along, even offline.</p>
