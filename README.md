@@ -117,17 +117,6 @@ permission denied: self-destruct disabled
       <p><a href="https://sud0.link/intro-redes"><code>./download-book</code></a></p>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://wh01s17.com/blog" aria-label="Open the wh01s17 blog and portfolio">
-        <img height="180" src="https://www.wh01s17.com/og.png" alt="wh01s17 blog and portfolio: CTF writeups, vulnerability notes, and technical articles">
-      </a>
-      <h3><a href="https://wh01s17.com/blog">wh01s17 Blog & Portfolio</a></h3>
-      <p>A static-generated knowledge base of CTF writeups, vulnerability notes and technical articles on pentesting, networking and web development, with search, RSS and per-route SEO.</p>
-      <p><code>Vue 3 · TypeScript · Vite SSG · Firebase</code></p>
-      <p><a href="https://wh01s17.com/blog"><code>./read-blog</code></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
       <a href="https://sudoaprende.com/" aria-label="Open the sudoaprende.com learning platform">
         <img height="180" src="https://sudoaprende.com/og-image.png" alt="sudoaprende.com: interactive GNU/Linux, Git, Cisco IOS, and cybersecurity learning platform">
       </a>
@@ -135,6 +124,17 @@ permission denied: self-destruct disabled
       <p>An open learning platform for GNU/Linux, Git, Cisco IOS and cybersecurity: guided terminal exercises, pentesting labs, instant feedback, XP, achievements and community rankings.</p>
       <p><code>Vue 3 · TypeScript · Supabase · Vitest</code></p>
       <p><a href="https://sudoaprende.com/"><code>./start-learning</code></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://r3play.dev" aria-label="Open the r3play animation viewer">
+        <img height="180" src="https://r3play.dev/og/ping-lan.png" alt="r3play: step-by-step 3D animation of a ping on a LAN, with ARP and ICMP">
+      </a>
+      <h3><a href="https://r3play.dev">r3play</a></h3>
+      <p>Networking and cybersecurity in slow motion: step-by-step 3D animations of packets, attacks and defenses, with simulated terminals and a packet inspector, mapped to OSI, ATT&amp;CK and OWASP.</p>
+      <p><code>Vue 3 · TypeScript · Three.js · GSAP</code></p>
+      <p><a href="https://r3play.dev"><code>./press-play</code></a></p>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://s3cflow.site" aria-label="Open the S3CFLOW security documentation workspace">
@@ -148,13 +148,13 @@ permission denied: self-destruct disabled
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/wh01s17/tidalamp" aria-label="Open the tidalamp repository">
-        <img height="180" src="https://raw.githubusercontent.com/wh01s17/tidalamp/main/img/tidalamp-banner.svg" alt="tidalamp: a Winamp-style TIDAL player running in a terminal, cycling through six colour palettes">
+      <a href="https://wh01s17.com/blog" aria-label="Open the wh01s17 blog and portfolio">
+        <img height="180" src="https://www.wh01s17.com/og.png" alt="wh01s17 blog and portfolio: CTF writeups, vulnerability notes, and technical articles">
       </a>
-      <h3><a href="https://github.com/wh01s17/tidalamp">tidalamp</a></h3>
-      <p>A TIDAL client for the Linux terminal with a Winamp-style interface: hi-res playback through mpv, synced lyrics, a 10-band equalizer, a real FFT spectrum analyzer and MPRIS.</p>
-      <p><code>Python · Textual · mpv · PyPI</code></p>
-      <p><a href="https://pypi.org/project/tidalamp/"><code>./pipx-install</code></a></p>
+      <h3><a href="https://wh01s17.com/blog">wh01s17 Blog & Portfolio</a></h3>
+      <p>A static-generated knowledge base of CTF writeups, vulnerability notes and technical articles on pentesting, networking and web development, with search, RSS and per-route SEO.</p>
+      <p><code>Vue 3 · TypeScript · Vite SSG · Firebase</code></p>
+      <p><a href="https://wh01s17.com/blog"><code>./read-blog</code></a></p>
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/wh01s17/agenthub-plugin-obsidian" aria-label="Open the AgentHub for Obsidian repository">
@@ -164,6 +164,46 @@ permission denied: self-destruct disabled
       <p>An Obsidian plugin that brings Claude Code, Codex and other coding agents into your notes: tabbed chats, note context, visible tool calls and diffs, permissions and session history.</p>
       <p><code>TypeScript · Preact · Obsidian · ACP</code></p>
       <p><a href="https://github.com/wh01s17/agenthub-plugin-obsidian"><code>./explore-plugin</code></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/wh01s17/tidalamp" aria-label="Open the tidalamp repository">
+        <img height="180" src="https://raw.githubusercontent.com/wh01s17/tidalamp/main/img/tidalamp-banner.svg" alt="tidalamp: a Winamp-style TIDAL player running in a terminal, cycling through six colour palettes">
+      </a>
+      <h3><a href="https://github.com/wh01s17/tidalamp">tidalamp</a></h3>
+      <p>A TIDAL client for the Linux terminal with a Winamp-style interface: hi-res playback through mpv, synced lyrics, a 10-band equalizer, a real FFT spectrum analyzer and MPRIS.</p>
+      <p><code>Python · Textual · mpv · PyPI</code></p>
+      <p><a href="https://pypi.org/project/tidalamp/"><code>./pipx-install</code></a></p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/wh01s17/gp-reader" aria-label="Open the GP Reader repository">
+        <img height="180" src="https://raw.githubusercontent.com/wh01s17/gp-reader/main/docs/captura.png" alt="GP Reader playing a guitar exercise: tablature, track mixer and a fretboard showing the current note">
+      </a>
+      <h3><a href="https://github.com/wh01s17/gp-reader">GP Reader</a></h3>
+      <p>A browser practice tool for Guitar Pro, MusicXML and TablEdit files: live speed control, loops, a speed trainer, per-track mixing, and a fretboard and keyboard that follow along, even offline.</p>
+      <p><code>Vue 3 · TypeScript · alphaTab · PWA</code></p>
+      <p><a href="https://gp-reader-six.vercel.app"><code>./open-tab</code></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/wh01s17/evo8-linux" aria-label="Open the evo8-linux repository">
+        <img height="180" src="https://raw.githubusercontent.com/wh01s17/evo8-linux/main/src/evo8/data/evo8-mixer.svg" alt="evo8-linux logo: a pixel 8 coloured like a level meter">
+      </a>
+      <h3><a href="https://github.com/wh01s17/evo8-linux">evo8-linux</a></h3>
+      <p>Control for the Audient EVO 8 on Linux: the internal monitor mix, loop-back, preamps and 48 V phantom over USB, plus a console-style PipeWire mixer and an optional virtual microphone.</p>
+      <p><code>Python · PySide6 · PipeWire · PyPI</code></p>
+      <p><a href="https://pypi.org/project/evo8-linux/"><code>./pipx-install</code></a></p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/wh01s17/ge150-linux" aria-label="Open the ge150-linux repository">
+        <img height="180" src="https://raw.githubusercontent.com/wh01s17/ge150-linux/main/docs/img/efectos.png" alt="ge150-linux: the Effects tab with a drawn amplifier, the effects chain and the AI tone assistant panel">
+      </a>
+      <h3><a href="https://github.com/wh01s17/ge150-linux">ge150-linux</a></h3>
+      <p>An editor for the MOOER GE150 on Linux: live editing of its 200 presets over USB, a drawing of every modelled unit, TONE3000 cabinet IRs and an AI tone assistant using Claude Code or Codex.</p>
+      <p><code>Python · PySide6 · USB HID · PyPI</code></p>
+      <p><a href="https://pypi.org/project/ge150-linux/"><code>./pipx-install</code></a></p>
     </td>
   </tr>
   <tr>
@@ -180,24 +220,13 @@ permission denied: self-destruct disabled
       <p><a href="https://github.com/wh01s17/android-launcher/releases/latest"><code>./download-apk</code></a></p>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/wh01s17/evo8-linux" aria-label="Open the evo8-linux repository">
-        <img height="180" src="https://raw.githubusercontent.com/wh01s17/evo8-linux/main/src/evo8/data/evo8-mixer.svg" alt="evo8-linux logo: a pixel 8 coloured like a level meter">
+      <a href="https://github.com/wh01s17/linux-scrollmaster" aria-label="Open the Linux ScrollMaster repository">
+        <img height="180" src="https://raw.githubusercontent.com/wh01s17/linux-scrollmaster/main/src-tauri/icons/icon.svg" alt="Linux ScrollMaster icon: outline of a mouse with its scroll wheel">
       </a>
-      <h3><a href="https://github.com/wh01s17/evo8-linux">evo8-linux</a></h3>
-      <p>Control for the Audient EVO 8 on Linux: the internal monitor mix, loop-back, preamps and 48 V phantom over USB, plus a console-style PipeWire mixer and an optional virtual microphone.</p>
-      <p><code>Python · PySide6 · PipeWire · PyPI</code></p>
-      <p><a href="https://pypi.org/project/evo8-linux/"><code>./pipx-install</code></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/wh01s17/ge150-linux" aria-label="Open the ge150-linux repository">
-        <img height="180" src="https://raw.githubusercontent.com/wh01s17/ge150-linux/main/docs/img/efectos.png" alt="ge150-linux: the Effects tab with a drawn amplifier, the effects chain and the AI tone assistant panel">
-      </a>
-      <h3><a href="https://github.com/wh01s17/ge150-linux">ge150-linux</a></h3>
-      <p>An editor for the MOOER GE150 on Linux: live editing of its 200 presets over USB, a drawing of every modelled unit, TONE3000 cabinet IRs and an AI tone assistant using Claude Code or Codex.</p>
-      <p><code>Python · PySide6 · USB HID · PyPI</code></p>
-      <p><a href="https://pypi.org/project/ge150-linux/"><code>./pipx-install</code></a></p>
+      <h3><a href="https://github.com/wh01s17/linux-scrollmaster">Linux ScrollMaster</a></h3>
+      <p>An independent Logitech MX Master 3S configurator for Linux: DPI, SmartShift, button remapping, gestures and per-app profiles on Hyprland, over native HID++ with no account or cloud.</p>
+      <p><code>Rust · Tauri · Vue 3 · HID++</code></p>
+      <p><a href="https://github.com/wh01s17/linux-scrollmaster/releases/latest"><code>./download-release</code></a></p>
     </td>
   </tr>
 </table>
