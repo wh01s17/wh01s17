@@ -129,7 +129,7 @@ permission denied: self-destruct disabled
   <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://r3play.dev" aria-label="Open the r3play animation viewer">
-        <img height="180" src="https://r3play.dev/og/ping-lan.png" alt="r3play: step-by-step 3D animation of a ping on a LAN, with ARP and ICMP">
+        <img height="180" src="img/r3play.png" alt="r3play home page: cybersecurity and networking in slow motion, with a 3D network of two PCs, a switch and a server">
       </a>
       <h3><a href="https://r3play.dev">r3play</a></h3>
       <p>Networking and cybersecurity in slow motion: step-by-step 3D animations of packets, attacks and defenses, with simulated terminals and a packet inspector, mapped to OSI, ATT&amp;CK and OWASP.</p>
